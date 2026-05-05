@@ -1,0 +1,16 @@
+# MiniRAG 依赖
+# 核心依赖
+openai>=1.0.0              # LLM API 调用（兼容 OpenAI 接口）
+chromadb>=0.4.0            # 向量数据库
+sentence-transformers>=2.2.0  # 本地 Embedding 模型
+
+# 文档解析
+PyMuPDF>=1.23.0            # PDF 解析（fitz）
+python-docx>=0.8.11        # Word/DOCX 解析
+
+# 配置管理
+pyyaml>=6.0                # YAML 配置文件解析
+
+# Web 界面
+fastapi>=0.100.0             # Web 后端框架
+uvicorn>=0.23.0              # ASGI 服务器

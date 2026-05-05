@@ -1,0 +1,21 @@
+{
+  "name": "MiniRAG 知识库问答",
+  "short_name": "MiniRAG",
+  "description": "个人知识库 RAG 问答系统",
+  "start_display": "standalone",
+  "background_color": "#f5f5f5",
+  "theme_color": "#4f46e5",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

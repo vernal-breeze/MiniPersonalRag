@@ -1,0 +1,54 @@
+# MiniRAG 配置文件示例
+# 复制此文件为 config.yaml 并填入你的实际配置
+
+# LLM API 配置
+llm:
+  # API 密钥（必填）
+  # 支持：DeepSeek / OpenAI / 其他兼容 OpenAI 格式的 API
+  api_key: "your-api-key-here"
+  
+  # API 基础地址
+  base_url: "https://api.deepseek.com"
+  
+  # 模型名称
+  model: "deepseek-v4-pro"
+  
+  # 生成参数
+  temperature: 0.7
+  max_tokens: 2000
+
+# Embedding 模型配置
+embedding:
+  # 提供者：local（本地）或 openai
+  provider: "local"
+  
+  # 本地模型名称（provider 为 local 时有效）
+  # 首次运行会自动从 HuggingFace 下载（约 1.2GB）
+  model_name: "BAAI/bge-m3"
+  
+  # 如果使用 openai  provider，需要填写 api_key
+  # api_key: "your-openai-key"
+
+# 知识库配置
+knowledge_base:
+  # 文档存放目录
+  directory: "./knowledge_base"
+  
+  # 文本块大小（字符数）
+  chunk_size: 500
+  
+  # 相邻块重叠字符数
+  chunk_overlap: 100
+
+# 检索配置
+retrieval:
+  # 检索返回的文档片段数量
+  top_k: 3
+
+# 向量数据库配置
+chroma:
+  # 数据持久化目录
+  persist_directory: "./chroma_db"
+  
+  # 集合名称
+  collection_name: "knowledge"
